@@ -1,0 +1,4 @@
+public enum StudyField {
+    SOFTWARE_ENGINEERING,
+    MECHANICAL_ENGINEERING
+}
